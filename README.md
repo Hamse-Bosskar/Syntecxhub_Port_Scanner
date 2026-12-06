@@ -1,6 +1,7 @@
 # Syntecxhub_Port_Scanner
 
 # TCP Port Scanner
+A multithreaded TCP port scanner built in Python for **Syntecxhub** Cyber Security Internship — **Week 1 (Project - 1)**. It prompts for a target IPv4 address and a port range, scans ports concurrently using `ThreadPoolExecutor`, reports **OPEN**, **CLOSED**, **TIMEOUT**, and **ERROR** states, and prints a final summary.
 ## Features
 
 * **Interactive IP & Port Range Input:** Enter a target IPv4 address along with a custom start and end port (`1`–`65535`).
